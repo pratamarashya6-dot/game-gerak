@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fruit Catch Game</title>
+
+    <link rel="stylesheet" href="gameBuah.css">
+
+    <script src="dist/gameFruits.js" defer></script>
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>🍓 FRUIT CATCH 🍎</h1>
+            <p>Tangkap buah sebanyak mungkin!</p>
+        </header>
+
+        <div class="name-container">
+            <label for="playerName">Nama Pemain</label>
+            <input
+                type="text"
+                id="playerName"
+                placeholder="Masukkan nama kamu..."
+                maxlength="15"
+            >
+        </div>
+
+        <div class="game-info">
+
+            <div class="info-box">
+                <span>🏆 SCORE</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="info-box">
+                <span>⭐ LEVEL</span>
+                <h2 id="level">1</h2>
+            </div>
+
+            <div class="info-box">
+                <span>❌ MISSED</span>
+                <h2 id="missed">0 / 5</h2>
+            </div>
+
+        </div>
+
+        <div class="canvas-container">
+
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <div id="gameMessage" class="game-message">
+
+                <h2>🍒 FRUIT CATCH</h2>
+
+                <p>
+                    Siapkan keranjangmu dan tangkap buah
+                    sebanyak mungkin!
+                </p>
+
+                <p>⬅️ ➡️ Gunakan tombol panah untuk bergerak</p>
+
+                <button id="startButton">START GAME</button>
+
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <p>🎮 Kontrol: ← → atau A / D</p>
+            <p>🍎 Jangan sampai 5 buah terlewat!</p>
+        </div>
+
+        <section class="leaderboard">
+
+            <h2>🏆 LEADERBOARD</h2>
+
+            <div id="leaderboardList">
+                <p>Belum ada pemain.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
